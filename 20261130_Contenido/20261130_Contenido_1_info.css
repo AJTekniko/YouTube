@@ -1,0 +1,37 @@
+/*
+Video: youtube.com/shorts/xkS5YPGiYs0
+
+La propiedad justify-content en CSS:
+
+Esta propiedad es utilizada para alinear los elementos hijos respecto al eje principal del contenedor flex. El valor flex-start alinea los elementos al inicio. El valor flex-end alinea los elementos al final. El valor center alinea los elementos al centro. El valor space-between distribuye los elementos uniformemente. El valor space-around distribuye los elementos uniformemente y le agrega espacio antes del primer elemento y después del último elemento, el cual es mitad del tamaño del espacio entre los elementos. Si solo hay un elemento, el elemento es centrado. El valor space-evenly distribuye los elementos uniformemente con espacios entre los elementos, y con espacio antes del primer elemento y después del último elemento.
+
+<style>*/
+  main {
+    display: flex;
+    justify-content: space-evenly;
+    border: 2px solid black;
+  }
+
+  div {
+    width: 80px;
+    height: 50px;
+  }
+
+  #primero {
+    background-color: green;
+  }
+
+  #segundo {
+    background-color: yellow;
+  }
+
+  #tercero {
+    background-color: red;
+  }/*
+
+</style>
+<main>
+  <div id="primero"></div>
+  <div id="segundo"></div>
+  <div id="tercero"></div>
+</main>*/
