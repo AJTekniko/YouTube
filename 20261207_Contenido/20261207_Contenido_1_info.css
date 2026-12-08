@@ -1,0 +1,39 @@
+/*
+Video: youtube.com/shorts/JMUs2_EuFcs
+
+La propiedad align-items en CSS:
+
+Esta propiedad es utilizada para alinear los elementos hijos del contenedor flex respecto al eje transversal. El valor center alinea los elementos al centro. El valor flex-start alinea los elementos al inicio del eje. El valor flex-end alinea los elementos al final del eje. El valor stretch estira los elementos que tienen a auto como su tamaño, pero no a los que tienen tamaño explícito. Considere el ejemplo que ve en pantalla.
+
+
+<style>*/
+  main {
+    display: flex;
+    height: 300px;
+    align-items: center;
+    border: 2px solid black;
+  }
+
+  div {
+    width: 80px;
+    height: 50px;
+  }
+
+  #primero {
+    background-color: green;
+  }
+
+  #segundo {
+    background-color: yellow;
+  }
+
+  #tercero {
+    background-color: red;
+  }/*
+
+</style>
+<main>
+  <div id="primero"></div>
+  <div id="segundo"></div>
+  <div id="tercero"></div>
+</main>*/
