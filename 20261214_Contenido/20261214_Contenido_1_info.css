@@ -1,0 +1,40 @@
+/*
+Video: youtube.com/shorts/XbdIrnuLGiw
+
+La propiedad align-self en CSS:
+
+Esta propiedad es utilizada para alinear un elemento flexible individualmente respecto al eje transversal. Puede tener los mismos valores que align-items: center, flex-start, flex-end, y stretch. Considere el ejemplo que ve en pantalla.
+
+
+<style>*/
+  main {
+    display: flex;
+    height: 300px;
+    align-items: flex-start;
+    border: 2px solid black;
+  }
+
+  div {
+    width: 80px;
+    height: 50px;
+  }
+
+  #primero {
+    background-color: green;
+  }
+
+  #segundo {
+    background-color: yellow;
+  }
+
+  #tercero {
+    background-color: red;
+    align-self: center;
+  }/*
+
+</style>
+<main>
+  <div id="primero"></div>
+  <div id="segundo"></div>
+  <div id="tercero"></div>
+</main>*/
