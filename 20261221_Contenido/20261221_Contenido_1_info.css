@@ -1,0 +1,21 @@
+/*
+Video: youtube.com/shorts/_pEGjCR2deI
+
+El selector de atributos en CSS:
+
+Esta herramienta es utilizada para aplicarle estilos a elementos que tienen ciertos atributos o valores. Se puede usar la tilde (~) para seleccionar todos los elementos donde un atributo contiene un valor. Se puede usar el símbolo de potencia (^) para dirigirse a un elemento donde el valor del atributo está precedido por un valor específico. Se puede usar signo de peso ($) para seleccionar elementos donde el valor del atributo termina con un valor específico. Considere el ejemplo que ve en pantalla.
+
+
+<style>*/
+  a {
+    display: block;
+  }
+
+  a[href][title] {
+    display:block;
+    color: green;
+  }/*
+
+</style>
+  <a href="https://ejemplo.com" title="Ejemplo de un enlace con un atributo title">Ejemplo de un enlace con un atributo title</a>
+  <a>Ejemplo de un enlace sin un atributo title o href</a>*/
