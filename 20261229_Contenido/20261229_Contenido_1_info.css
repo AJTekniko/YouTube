@@ -1,0 +1,34 @@
+/*
+Video: youtube.com/shorts/_vECeHWVg4I
+
+El diseño web adaptable en CSS:
+
+Este término se refiere al desarrollo web enfocado en la experiencia de visualización e interacción en diferentes dispositivos. Normalmente depende en tres características: cuadrículas fluidas que utilizan unidades relativas, imágenes flexibles, y media queries que permiten diferentes estilos dependiendo en los dispositivos que son usados. Considere el ejemplo que ve en pantalla.
+
+
+<style>*/
+  .contenedor {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  @media (min-width: 768px) {
+    .contenedor {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .contenedor {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+  }
+/*
+</style>
+
+<div class="contenedor">
+  <div class="elemento">Elemento 1</div>
+  <div class="elemento">Elemento 2</div>
+  <div class="elemento">Elemento 3</div>
+</div>*/
